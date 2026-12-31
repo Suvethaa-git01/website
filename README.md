@@ -1,5 +1,5 @@
 # Ex.05 Restaurant Website
-# Date:
+# Date:4/11/2026
 # AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
 
@@ -475,6 +475,8 @@ footer
 <img width="1025" height="466" alt="Screenshot 2026-12-31 113657" src="https://github.com/user-attachments/assets/c6df0848-cb09-45a5-bae0-95ed1dfb5824" />
 <img width="1037" height="448" alt="Screenshot 2026-12-31 115328" src="https://github.com/user-attachments/assets/4c6bed8b-0c70-4d99-b865-4bd45a15390e" />
 <img width="1600" height="737" alt="suuu" src="https://github.com/user-attachments/assets/6ba3e33d-ec8c-4b3c-99c5-e748bf3792c8" />
+<img width="1040" height="462" alt="Screenshot 2026-12-31 115044" src="https://github.com/user-attachments/assets/996e015e-f8f5-44b6-9c93-c23df704c231" />
+
 
 
 # RESULT:
